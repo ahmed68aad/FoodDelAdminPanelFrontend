@@ -10,7 +10,7 @@ import Orders from "./pages/orders/Orders";
 function App() {
   const url =
     import.meta.env.VITE_API_URL ||
-    "https://fooddelbackend-production-994e.up.railway.app";
+    "https://fooddelbackend-production-7a6c.up.railway.app";
 
   return (
     <div>
